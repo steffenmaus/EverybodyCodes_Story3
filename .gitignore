@@ -1,4 +1,5 @@
 .venv
 .idea
 *.txt
+backup
 quest00
